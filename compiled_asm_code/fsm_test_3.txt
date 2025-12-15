@@ -1,0 +1,27 @@
+Address     Code        Basic                        Line Source
+
+4194304  0x02800513  addi x10,x0,40               5        addi x10, x0, 40
+4194308  0x02c00593  addi x11,x0,44               6        addi x11, x0, 44
+4194312  0x00f00293  addi x5,x0,15                9        addi x5, x0, 15
+4194316  0x01400313  addi x6,x0,20                10       addi x6, x0, 20
+4194320  0x01200393  addi x7,x0,18                11       addi x7, x0, 18
+4194324  0x00129613  slli x12,x5,1                12       slli x12, x5, 1
+4194328  0x00b31693  slli x13,x6,11               13       slli x13, x6, 11
+4194332  0x00d66633  or x12,x12,x13               14       or x12, x12, x13
+4194336  0x01539713  slli x14,x7,21               15       slli x14, x7, 21
+4194340  0x00e66633  or x12,x12,x14               16       or x12, x12, x14
+4194344  0x00166613  ori x12,x12,1                18       ori x12, x12, 1
+4194348  0x00c52023  sw x12,0(x10)                19       sw x12, 0(x10)
+4194352  0x0005a783  lw x15,0(x11)                21       lw x15, 0(x11)
+4194356  0x0017f793  andi x15,x15,1               22       andi x15, x15, 1
+4194360  0xfe078ce3  beq x15,x0,-8                23       beq x15, x0, wait3_1
+4194364  0xffe67613  andi x12,x12,-2              24       andi x12, x12, -2
+4194368  0x00c52023  sw x12,0(x10)                25       sw x12, 0(x10)
+4194372  0x00166613  ori x12,x12,1                27       ori x12, x12, 1
+4194376  0x00c52023  sw x12,0(x10)                28       sw x12, 0(x10)
+4194380  0x0005a783  lw x15,0(x11)                30       lw x15, 0(x11)
+4194384  0x0017f793  andi x15,x15,1               31       andi x15, x15, 1
+4194388  0xfe078ce3  beq x15,x0,-8                32       beq x15, x0, wait3_2
+4194392  0xffe67613  andi x12,x12,-2              33       andi x12, x12, -2
+4194396  0x00c52023  sw x12,0(x10)                34       sw x12, 0(x10)
+4194400  0x00000063  beq x0,x0,0                  37       beq x0, x0, done
